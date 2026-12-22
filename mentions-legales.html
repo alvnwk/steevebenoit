@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mentions légales, Steeve Benoit</title>
-<meta name="theme-color" content="#0d1626">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -87,10 +87,53 @@ html{scroll-padding-top:72px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .ml{max-width:760px}.ml h1{font-size:clamp(2rem,4vw,2.8rem)}.ml h2{font-size:1.35rem;margin:40px 0 12px}.ml p+p{margin-top:12px}.ml dl{display:grid;grid-template-columns:minmax(0,200px) 1fr;gap:10px 24px}.ml dt{color:var(--gris)}.ml dd{margin:0;font-size:inherit;overflow-wrap:anywhere}
 @media(max-width:820px){.ml dl{grid-template-columns:1fr;gap:0}.ml dd{margin-bottom:12px}footer{padding-bottom:32px}}
+
+/* Version claire et colorée */
+:root{--rouge:#d3202f;--rouge2:#ad1522;--bleu:#1463b8;--jaune:#ffc72e;--ciel:#e2f0fc;--papier:#fff;--argent:#e2f0fc;--trait:#d5dee8}
+header{background:#fff;color:var(--nuit);box-shadow:0 1px 0 var(--trait)}
+header :focus-visible,.barre :focus-visible{outline-color:var(--bleu)}
+nav a:hover,nav a[aria-current]{border-color:var(--rouge)}
+.menu{color:var(--nuit)}
+.hero{position:relative;background:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0 0 0 54%;background:var(--jaune);border-bottom-left-radius:clamp(60px,11vw,170px)}
+.hero>*{position:relative}
+.van{animation:arrive .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes arrive{from{transform:translateX(14%)}}
+.metiers{grid-template-columns:repeat(4,1fr);gap:18px}
+.metiers li{display:flex;flex-direction:column;gap:30px;padding:26px 24px 28px;border:0;border-radius:18px;color:#fff}
+.metiers li:nth-child(1){background:var(--rouge)}
+.metiers li:nth-child(2){background:var(--prune)}
+.metiers li:nth-child(3){background:var(--bleu)}
+.metiers li:nth-child(4){background:var(--jaune);color:var(--nuit)}
+.metiers svg{width:76px;height:76px;margin:-6px 0 0 -8px;border-radius:0}
+.metiers p{color:inherit}
+.note{border:0;padding-top:0}
+#realisations{padding-top:0}
+.ch label:hover span{border-color:var(--bleu)}
+.ch input:checked+span{background:var(--bleu);border-color:var(--bleu)}
+.coord{background:var(--bleu)}.coord dt{color:#dcebfa}
+.coord :focus-visible{outline-color:var(--jaune)}
+.coord .l{border-color:#fff}
+.tel{border-color:var(--jaune)}.tel:hover{color:var(--jaune)}
+.ph img{transition:transform .35s ease}.ph:hover img{filter:none;transform:scale(1.035)}
+.tags a:hover{background:var(--bleu);border-color:var(--bleu)}
+.suite{background:var(--jaune)}.suite .retrait{color:var(--nuit)}
+@media(max-width:1100px) and (min-width:601px){.metiers{grid-template-columns:1fr 1fr}}
+@media(max-width:920px){
+nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-color:var(--trait)}
+.hero::before{inset:auto 0 0 0;height:36%;border-radius:0}
+.barre{background:#fff;box-shadow:0 -1px 0 var(--trait),0 -8px 20px rgba(13,22,38,.08)}
+.barre .l{border-color:var(--nuit);color:var(--nuit)}.barre .l:hover{background:var(--nuit);color:#fff}
+}
+@media(max-width:600px){
+.metiers{grid-template-columns:1fr;gap:12px}
+.metiers li{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:center;padding:18px 20px 18px 14px}.metiers svg{width:60px;height:60px;margin:0}
+}
+@media(prefers-reduced-motion:reduce){.van{animation:none}.ph img{transition:none}}
 </style>
 </head>
 <body>
-<header><a class="marque" href="index.html"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#d8303f" d="M262,240L447,112L447,177L262,269z"/><path fill="#fff" d="M461,112L646,240L646,269L461,177z"/><path fill="#fff" d="M234,305L296,275L296,450L234,455z"/><path fill="#d8303f" d="M309,258L372,228L372,443L309,448z"/><path fill="#fff" d="M385,219L447,190L447,436L385,441z"/><path fill="#d8303f" d="M461,190L523,220L523,440L461,436z"/><path fill="#d8303f" d="M537,228L599,258L599,448L537,443z"/><path fill="#fff" d="M613,275L674,305L674,455L613,450z"/><path fill="#fff" d="M166,481L447,452L447,527L166,509z"/><path fill="#fff" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a><nav aria-label="Menu"><a href="index.html">Retour au site</a></nav><a class="btn r" href="tel:+33649329960">06 49 32 99 60</a></header>
+<header><a class="marque" href="index.html"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#d3202f" d="M262,240L447,112L447,177L262,269z"/><path fill="#0d1626" d="M461,112L646,240L646,269L461,177z"/><path fill="#0d1626" d="M234,305L296,275L296,450L234,455z"/><path fill="#d3202f" d="M309,258L372,228L372,443L309,448z"/><path fill="#0d1626" d="M385,219L447,190L447,436L385,441z"/><path fill="#d3202f" d="M461,190L523,220L523,440L461,436z"/><path fill="#d3202f" d="M537,228L599,258L599,448L537,443z"/><path fill="#0d1626" d="M613,275L674,305L674,455L613,450z"/><path fill="#0d1626" d="M166,481L447,452L447,527L166,509z"/><path fill="#0d1626" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a><nav aria-label="Menu"><a href="index.html">Retour au site</a></nav><a class="btn r" href="tel:+33649329960">06 49 32 99 60</a></header>
 <main><section><div class="ml">
 <h1>Mentions légales</h1>
 <p style="margin-top:18px">Pour toute question relative au site internet, merci de contacter Alvin Nowakowski : <a href="mailto:contact@anowakowski.eu">contact@anowakowski.eu</a>.</p>

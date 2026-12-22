@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Steeve Benoit, travaux neuf et rénovation à Lisieux</title>
 <meta name="description" content="Peinture, sols et murs, plomberie, isolation et aménagement de combles à Lisieux (14100). Steeve Benoit, 06 49 32 99 60.">
-<meta name="theme-color" content="#0d1626">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -112,12 +112,55 @@ html{scroll-padding-top:72px}
 .txt .cta{display:none}footer{padding-bottom:104px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Version claire et colorée */
+:root{--rouge:#d3202f;--rouge2:#ad1522;--bleu:#1463b8;--jaune:#ffc72e;--ciel:#e2f0fc;--papier:#fff;--argent:#e2f0fc;--trait:#d5dee8}
+header{background:#fff;color:var(--nuit);box-shadow:0 1px 0 var(--trait)}
+header :focus-visible,.barre :focus-visible{outline-color:var(--bleu)}
+nav a:hover,nav a[aria-current]{border-color:var(--rouge)}
+.menu{color:var(--nuit)}
+.hero{position:relative;background:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0 0 0 54%;background:var(--jaune);border-bottom-left-radius:clamp(60px,11vw,170px)}
+.hero>*{position:relative}
+.van{animation:arrive .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes arrive{from{transform:translateX(14%)}}
+.metiers{grid-template-columns:repeat(4,1fr);gap:18px}
+.metiers li{display:flex;flex-direction:column;gap:30px;padding:26px 24px 28px;border:0;border-radius:18px;color:#fff}
+.metiers li:nth-child(1){background:var(--rouge)}
+.metiers li:nth-child(2){background:var(--prune)}
+.metiers li:nth-child(3){background:var(--bleu)}
+.metiers li:nth-child(4){background:var(--jaune);color:var(--nuit)}
+.metiers svg{width:76px;height:76px;margin:-6px 0 0 -8px;border-radius:0}
+.metiers p{color:inherit}
+.note{border:0;padding-top:0}
+#realisations{padding-top:0}
+.ch label:hover span{border-color:var(--bleu)}
+.ch input:checked+span{background:var(--bleu);border-color:var(--bleu)}
+.coord{background:var(--bleu)}.coord dt{color:#dcebfa}
+.coord :focus-visible{outline-color:var(--jaune)}
+.coord .l{border-color:#fff}
+.tel{border-color:var(--jaune)}.tel:hover{color:var(--jaune)}
+.ph img{transition:transform .35s ease}.ph:hover img{filter:none;transform:scale(1.035)}
+.tags a:hover{background:var(--bleu);border-color:var(--bleu)}
+.suite{background:var(--jaune)}.suite .retrait{color:var(--nuit)}
+@media(max-width:1100px) and (min-width:601px){.metiers{grid-template-columns:1fr 1fr}}
+@media(max-width:920px){
+nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-color:var(--trait)}
+.hero::before{inset:auto 0 0 0;height:36%;border-radius:0}
+.barre{background:#fff;box-shadow:0 -1px 0 var(--trait),0 -8px 20px rgba(13,22,38,.08)}
+.barre .l{border-color:var(--nuit);color:var(--nuit)}.barre .l:hover{background:var(--nuit);color:#fff}
+}
+@media(max-width:600px){
+.metiers{grid-template-columns:1fr;gap:12px}
+.metiers li{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:center;padding:18px 20px 18px 14px}.metiers svg{width:60px;height:60px;margin:0}
+}
+@media(prefers-reduced-motion:reduce){.van{animation:none}.ph img{transition:none}}
 </style>
 </head>
 <body>
 <a class="saut" href="#main">Aller au contenu</a>
 <header>
-<a class="marque" href="#main"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#d8303f" d="M262,240L447,112L447,177L262,269z"/><path fill="#fff" d="M461,112L646,240L646,269L461,177z"/><path fill="#fff" d="M234,305L296,275L296,450L234,455z"/><path fill="#d8303f" d="M309,258L372,228L372,443L309,448z"/><path fill="#fff" d="M385,219L447,190L447,436L385,441z"/><path fill="#d8303f" d="M461,190L523,220L523,440L461,436z"/><path fill="#d8303f" d="M537,228L599,258L599,448L537,443z"/><path fill="#fff" d="M613,275L674,305L674,455L613,450z"/><path fill="#fff" d="M166,481L447,452L447,527L166,509z"/><path fill="#fff" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a>
+<a class="marque" href="#main"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#d3202f" d="M262,240L447,112L447,177L262,269z"/><path fill="#0d1626" d="M461,112L646,240L646,269L461,177z"/><path fill="#0d1626" d="M234,305L296,275L296,450L234,455z"/><path fill="#d3202f" d="M309,258L372,228L372,443L309,448z"/><path fill="#0d1626" d="M385,219L447,190L447,436L385,441z"/><path fill="#d3202f" d="M461,190L523,220L523,440L461,436z"/><path fill="#d3202f" d="M537,228L599,258L599,448L537,443z"/><path fill="#0d1626" d="M613,275L674,305L674,455L613,450z"/><path fill="#0d1626" d="M166,481L447,452L447,527L166,509z"/><path fill="#0d1626" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a>
 <button type="button" class="menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
 <nav id="nav" aria-label="Menu"><a href="#travaux">Travaux</a><a href="realisations.html">Réalisations</a><a href="#demande">Votre projet</a><a href="#contact">Contact</a></nav>
 <a class="btn r" href="tel:+33649329960">06 49 32 99 60</a>
@@ -134,20 +177,20 @@ html{scroll-padding-top:72px}
 <section id="travaux"><div class="in">
 <h2>Les travaux proposés</h2>
 <ul class="metiers">
-<li><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" fill="#c4202f"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="15" width="36" height="14" rx="3" fill="#fff" stroke="none"/><path d="M51 22h6v13H36v8" stroke-width="4"/><path d="M36 45v12" stroke-width="8"/></g></svg><div><h3>Peinture</h3><p>Intérieur et extérieur : murs, plafonds, façades.</p></div></li>
-<li><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" fill="#8f1258"/><path d="M24 23h32v13L43 54H12l12-18z" fill="#fff"/><rect x="20" y="18" width="38" height="14" rx="7" fill="#fff" stroke="#8f1258" stroke-width="2.5"/><circle cx="51" cy="25" r="3" fill="#8f1258"/></svg><div><h3>Sols et murs</h3><p>Pose de revêtements, pour refaire une pièce ou finir une construction.</p></div></li>
-<li><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" fill="#1a6fb0"/><path d="M14 30h30a12 12 0 0 1 12 12v4H46v-3a3 3 0 0 0-3-3H14z" fill="#fff"/><path d="M29 30V19M20 18h18" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M51 50c3 4 4 5.500 4 7.500a4 4 0 0 1-8 0c0-2 1-3.500 4-7.500z" fill="#fff"/></svg><div><h3>Plomberie et sanitaires</h3><p>Salle de bains, cuisine, WC : installation et remplacement.</p></div></li>
-<li><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" fill="#e3a510"/><path d="M11 36 36 14l25 22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 38v19h34V38" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M27 47q4.500-7 9 0t9 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><div><h3>Isolation</h3><p>À l’intérieur, ou par l’extérieur pour envelopper toute la maison.</p></div></li>
+<li><svg viewBox="0 0 72 72" aria-hidden="true"><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="15" width="36" height="14" rx="3" fill="#fff" stroke="none"/><path d="M51 22h6v13H36v8" stroke-width="4"/><path d="M36 45v12" stroke-width="8"/></g></svg><div><h3>Peinture</h3><p>Intérieur et extérieur : murs, plafonds, façades.</p></div></li>
+<li><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M24 23h32v13L43 54H12l12-18z" fill="#fff"/><rect x="20" y="18" width="38" height="14" rx="7" fill="#fff" stroke="#8f1258" stroke-width="2.5"/><circle cx="51" cy="25" r="3" fill="#8f1258"/></svg><div><h3>Sols et murs</h3><p>Pose de revêtements, pour refaire une pièce ou finir une construction.</p></div></li>
+<li><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M14 30h30a12 12 0 0 1 12 12v4H46v-3a3 3 0 0 0-3-3H14z" fill="#fff"/><path d="M29 30V19M20 18h18" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M51 50c3 4 4 5.500 4 7.500a4 4 0 0 1-8 0c0-2 1-3.500 4-7.500z" fill="#fff"/></svg><div><h3>Plomberie et sanitaires</h3><p>Salle de bains, cuisine, WC : installation et remplacement.</p></div></li>
+<li><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M11 36 36 14l25 22" fill="none" stroke="#0d1626" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 38v19h34V38" fill="none" stroke="#0d1626" stroke-width="5" stroke-linejoin="round"/><path d="M27 47q4.500-7 9 0t9 0" fill="none" stroke="#0d1626" stroke-width="4" stroke-linecap="round"/></svg><div><h3>Isolation</h3><p>À l’intérieur, ou par l’extérieur pour envelopper toute la maison.</p></div></li>
 </ul>
 <p class="note"><b>Et aussi :</b> aménagement de combles et travaux divers. Si votre projet n’est pas dans la liste, appelez pour en parler.</p>
 </div></section>
 <section id="realisations" class="rea"><div class="in">
 <h2>Un exemple de chantier</h2>
 <div class="chs">
-<article class="large"><h3>Aménagement de combles</h3><p class="lieu">Agglomération lexovienne</p><p>Isolation, murs et plafonds blancs, charpente ancienne gardée apparente, avec création d’une salle de bain. Chantier en cours de finition.</p><div class="phs"><figure><button type="button" class="ph" data-c="Avant"><img src="photos/combles-1-avant.webp" width="900" height="1200" loading="lazy" alt="Combles bruts avec charpente ancienne et plancher en bois aggloméré"></button><figcaption>Avant</figcaption></figure>
-<figure><button type="button" class="ph" data-c="Pendant : l’isolation"><img src="photos/combles-2-isolation.webp" width="900" height="1200" loading="lazy" alt="Isolant posé entre les poutres et rails métalliques en place"></button><figcaption>Pendant : l’isolation</figcaption></figure>
-<figure><button type="button" class="ph" data-c="Après : la pièce"><img src="photos/combles-4-piece.webp" width="900" height="1200" loading="lazy" alt="Combles aux murs blancs avec poteau et poutres en bois apparents"></button><figcaption>Après : la pièce</figcaption></figure>
-<figure><button type="button" class="ph" data-c="Après : la charpente"><img src="photos/combles-3-charpente.webp" width="886" height="1181" loading="lazy" alt="Charpente en bois éclairée par des spots, entourée de murs blancs"></button><figcaption>Après : la charpente</figcaption></figure></div></article>
+<article class="large"><h3>Salle de bain refaite après un dégât des eaux</h3><p class="lieu">Agglomération lexovienne</p><p>Grande baignoire de 190 × 90 cm à la place de l’ancienne, WC suspendu Geberit, faïence et parquet massif pont de bateau.</p><div class="phs"><figure><button type="button" class="ph" data-c="Avant : la baignoire"><img src="photos/sdb-1-baignoire-avant.webp" width="900" height="1200" loading="lazy" alt="Ancienne baignoire blanche sans habillage, faïence blanche et frise bleue"></button><figcaption>Avant : la baignoire</figcaption></figure>
+<figure><button type="button" class="ph" data-c="Après : la baignoire"><img src="photos/sdb-2-baignoire-apres.webp" width="900" height="1200" loading="lazy" alt="Grande baignoire habillée de faïence blanche en relief, colonne de mosaïque et parquet foncé"></button><figcaption>Après : la baignoire</figcaption></figure>
+<figure><button type="button" class="ph" data-c="Avant : les WC"><img src="photos/sdb-3-wc-avant.webp" width="900" height="1200" loading="lazy" alt="WC déposés, bâti-support visible dans le mur ouvert"></button><figcaption>Avant : les WC</figcaption></figure>
+<figure><button type="button" class="ph" data-c="Après : les WC"><img src="photos/sdb-4-wc-apres.webp" width="900" height="1200" loading="lazy" alt="WC suspendu sur une bande de mosaïque bleue, parquet pont de bateau"></button><figcaption>Après : les WC</figcaption></figure></div></article>
 </div>
 <div class="cta"><a class="btn r" href="realisations.html">Voir nos réalisations</a></div>
 </div></section>
