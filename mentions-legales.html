@@ -95,7 +95,7 @@ header :focus-visible,.barre :focus-visible{outline-color:var(--bleu)}
 nav a:hover,nav a[aria-current]{border-color:var(--rouge)}
 .menu{color:var(--nuit)}
 .hero{position:relative;background:#fff;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0 0 0 54%;background:var(--jaune);border-bottom-left-radius:clamp(60px,11vw,170px)}
+.hero::before{content:"";position:absolute;inset:0 0 0 54%;background:var(--ciel);border-bottom-left-radius:clamp(60px,11vw,170px)}
 .hero>*{position:relative}
 .van{animation:arrive .9s cubic-bezier(.2,.8,.2,1) both}
 @keyframes arrive{from{transform:translateX(14%)}}
@@ -117,8 +117,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--rouge)}
 .tel{border-color:var(--jaune)}.tel:hover{color:var(--jaune)}
 .ph img{transition:transform .35s ease}.ph:hover img{filter:none;transform:scale(1.035)}
 .tags a:hover{background:var(--bleu);border-color:var(--bleu)}
-.suite{background:var(--jaune)}.suite .retrait{color:var(--nuit)}
-.suite .r{background:#fff;color:var(--nuit)}.suite .r:hover{background:var(--nuit);color:#fff}
+.suite{background:var(--ciel)}
 @media(max-width:1100px) and (min-width:601px){.metiers{grid-template-columns:1fr 1fr}}
 @media(max-width:920px){
 nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-color:var(--trait)}
@@ -131,13 +130,13 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 .metiers li{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:center;padding:18px 20px 18px 14px}.metiers svg{width:60px;height:60px;margin:0}
 }
 @media(prefers-reduced-motion:reduce){.van{animation:none}.ph img{transition:none}}
-.avis{background:var(--jaune)}.avis .src{margin-top:14px}
+.avis{background:#fff;padding-top:0}.avis .src{margin-top:14px;color:var(--gris)}
 .cartes{columns:3;column-gap:18px;margin-top:36px}
-.cartes figure{margin:0 0 18px;padding:24px 24px 22px;background:#fff;border-radius:18px;break-inside:avoid}
+.cartes figure{margin:0 0 18px;padding:24px 24px 22px;background:#fff;border:1px solid var(--trait);border-radius:18px;break-inside:avoid}
 .cartes svg{display:block;width:118px;height:22px;margin-bottom:14px}
 .cartes p+p{margin-top:.5em}
 .cartes figcaption{margin-top:16px;font-weight:600}.cartes figcaption span{display:block;font-weight:400;color:var(--gris);font-size:.95rem}
-.avis .cta{margin-top:28px}.avis .r{background:#fff;color:var(--nuit)}.avis .r:hover{background:var(--nuit);color:#fff}
+.avis .cta{margin-top:28px}
 @media(max-width:1100px){.cartes{columns:2}}
 @media(max-width:700px){.cartes{columns:1}.cartes figure{padding:20px}}
 @media(min-width:921px) and (max-width:1080px){header{gap:20px}nav{gap:18px}}
