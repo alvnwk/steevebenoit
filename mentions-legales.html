@@ -131,6 +131,16 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 .metiers li{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:center;padding:18px 20px 18px 14px}.metiers svg{width:60px;height:60px;margin:0}
 }
 @media(prefers-reduced-motion:reduce){.van{animation:none}.ph img{transition:none}}
+.avis{background:var(--jaune)}.avis .src{margin-top:14px}
+.cartes{columns:3;column-gap:18px;margin-top:36px}
+.cartes figure{margin:0 0 18px;padding:24px 24px 22px;background:#fff;border-radius:18px;break-inside:avoid}
+.cartes svg{display:block;width:118px;height:22px;margin-bottom:14px}
+.cartes p+p{margin-top:.5em}
+.cartes figcaption{margin-top:16px;font-weight:600}.cartes figcaption span{display:block;font-weight:400;color:var(--gris);font-size:.95rem}
+.avis .cta{margin-top:28px}.avis .r{background:#fff;color:var(--nuit)}.avis .r:hover{background:var(--nuit);color:#fff}
+@media(max-width:1100px){.cartes{columns:2}}
+@media(max-width:700px){.cartes{columns:1}.cartes figure{padding:20px}}
+@media(min-width:921px) and (max-width:1080px){header{gap:20px}nav{gap:18px}}
 </style>
 </head>
 <body>

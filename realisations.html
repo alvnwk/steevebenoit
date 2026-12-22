@@ -158,6 +158,16 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 .metiers li{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:center;padding:18px 20px 18px 14px}.metiers svg{width:60px;height:60px;margin:0}
 }
 @media(prefers-reduced-motion:reduce){.van{animation:none}.ph img{transition:none}}
+.avis{background:var(--jaune)}.avis .src{margin-top:14px}
+.cartes{columns:3;column-gap:18px;margin-top:36px}
+.cartes figure{margin:0 0 18px;padding:24px 24px 22px;background:#fff;border-radius:18px;break-inside:avoid}
+.cartes svg{display:block;width:118px;height:22px;margin-bottom:14px}
+.cartes p+p{margin-top:.5em}
+.cartes figcaption{margin-top:16px;font-weight:600}.cartes figcaption span{display:block;font-weight:400;color:var(--gris);font-size:.95rem}
+.avis .cta{margin-top:28px}.avis .r{background:#fff;color:var(--nuit)}.avis .r:hover{background:var(--nuit);color:#fff}
+@media(max-width:1100px){.cartes{columns:2}}
+@media(max-width:700px){.cartes{columns:1}.cartes figure{padding:20px}}
+@media(min-width:921px) and (max-width:1080px){header{gap:20px}nav{gap:18px}}
 </style>
 </head>
 <body>
@@ -165,7 +175,7 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 <header>
 <a class="marque" href="index.html"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#d3202f" d="M262,240L447,112L447,177L262,269z"/><path fill="#0d1626" d="M461,112L646,240L646,269L461,177z"/><path fill="#0d1626" d="M234,305L296,275L296,450L234,455z"/><path fill="#d3202f" d="M309,258L372,228L372,443L309,448z"/><path fill="#0d1626" d="M385,219L447,190L447,436L385,441z"/><path fill="#d3202f" d="M461,190L523,220L523,440L461,436z"/><path fill="#d3202f" d="M537,228L599,258L599,448L537,443z"/><path fill="#0d1626" d="M613,275L674,305L674,455L613,450z"/><path fill="#0d1626" d="M166,481L447,452L447,527L166,509z"/><path fill="#0d1626" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a>
 <button type="button" class="menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
-<nav id="nav" aria-label="Menu"><a href="index.html#travaux">Travaux</a><a href="realisations.html" aria-current="page">Réalisations</a><a href="index.html#demande">Votre projet</a><a href="index.html#contact">Contact</a></nav>
+<nav id="nav" aria-label="Menu"><a href="index.html#travaux">Travaux</a><a href="realisations.html" aria-current="page">Réalisations</a><a href="index.html#avis">Avis</a><a href="index.html#demande">Votre projet</a><a href="index.html#contact">Contact</a></nav>
 <a class="btn r" href="tel:+33649329960">06 49 32 99 60</a>
 </header>
 <main id="main">
