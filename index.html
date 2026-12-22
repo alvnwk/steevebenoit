@@ -227,7 +227,7 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 <form id="f" novalidate>
 <fieldset><legend>Quels travaux ?</legend><div class="ch" id="types"></div></fieldset>
 <fieldset><legend>Quel type de chantier ?</legend><div class="ch"><label><input type="radio" name="c" value="Rénovation" checked><span>Rénovation</span></label><label><input type="radio" name="c" value="Neuf"><span>Neuf</span></label></div></fieldset>
-<div><label class="t" for="m">Votre projet en quelques mots</label><textarea class="champ" id="m" placeholder="Ex. : repeindre un salon de 25 m²"></textarea></div>
+<div><label class="t" for="m">Votre projet en quelques mots</label><textarea class="champ" id="m" aria-describedby="ph" placeholder="Ex. : repeindre un salon de 25 m²"></textarea><p class="aide" id="ph" style="margin-top:8px">Une ou deux photos aident à estimer les travaux. Vous pourrez les ajouter à votre e-mail ou SMS avant de l’envoyer.</p></div>
 <div><label class="t" for="n">Votre nom</label><input class="champ" id="n" autocomplete="name" aria-describedby="e"></div>
 <p class="err" id="e" role="alert"></p>
 <div class="cta"><button class="btn r" type="submit" value="mail">Préparer l’e-mail</button><button class="btn d" type="submit" value="sms">Préparer le SMS</button></div>
@@ -260,7 +260,7 @@ $('f').addEventListener('submit',ev=>{
  const c=document.querySelector('[name=c]:checked').value;
  const txt=['Bonjour,','',t.length?'Travaux : '+t.join(', '):'','Chantier : '+c,m?'Projet : '+m:'','',n].filter((l,i,a)=>l||a[i-1]).join('\r\n');
  const sms=ev.submitter&&ev.submitter.value==='sms';
- $('ok').textContent=sms?'Votre application de SMS s’ouvre. Relisez, puis envoyez. Rien ne s’ouvre ? Appelez le 06 49 32 99 60.':'Votre messagerie s’ouvre. Relisez, puis envoyez. Rien ne s’ouvre ? Écrivez à bsr14100@gmail.com.';
+ $('ok').textContent=sms?'Votre application de SMS s’ouvre. Relisez, ajoutez vos photos si vous en avez, puis envoyez. Rien ne s’ouvre ? Appelez le 06 49 32 99 60.':'Votre messagerie s’ouvre. Relisez, ajoutez vos photos si vous en avez, puis envoyez. Rien ne s’ouvre ? Écrivez à bsr14100@gmail.com.';
  location.href=sms?'sms:+33649329960?&body='+encodeURIComponent(txt):'mailto:bsr14100@gmail.com?subject='+encodeURIComponent('Demande de travaux, '+n)+'&body='+encodeURIComponent(txt);
 });
 const mb=document.querySelector('.menu'),nv=$('nav'),mm=o=>{nv.classList.toggle('ouvert',o);mb.setAttribute('aria-expanded',o)};
