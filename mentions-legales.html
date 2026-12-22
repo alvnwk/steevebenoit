@@ -117,7 +117,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--bleu)}
 .tags a:hover{background:var(--bleu);border-color:var(--bleu)}
 .suite{background:var(--ciel)}
 @media(max-width:1100px) and (min-width:601px){.metiers{grid-template-columns:1fr 1fr}}
-@media(max-width:920px){
+@media(max-width:1020px){
 nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-color:var(--trait)}
 .hero::before{inset:auto 0 0 0;height:36%;border-radius:0}
 .barre{background:#fff;box-shadow:0 -1px 0 var(--trait),0 -8px 20px rgba(13,22,38,.08)}
@@ -137,17 +137,47 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 .avis .cta{margin-top:28px}
 @media(max-width:1100px){.cartes{columns:2}}
 @media(max-width:700px){.cartes{columns:1}.cartes figure{padding:20px}}
-@media(min-width:921px) and (max-width:1080px){header{gap:18px}nav{gap:14px}header .btn{padding:6px 14px}}
+@media(min-width:1021px) and (max-width:1160px){header{gap:18px}nav{gap:14px}header .btn{padding:6px 14px}}
 .cartes .lien{display:inline-block;margin-top:8px;padding:6px 0;color:var(--bleu);font-weight:500}.cartes .lien:hover{color:var(--nuit)}
 .note-g{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:20px;font-size:1.175rem}.note-g svg{width:36px;height:36px}.note-g b{font:600 2.1rem/1.1 Franklin,sans-serif}
 .note+.note{margin-top:10px}
 .rge{margin-top:18px;padding:18px 24px;background:var(--ciel);border-radius:18px}.rge a{color:var(--bleu);font-weight:500}@media(max-width:600px){.rge{margin-top:12px;padding:18px 20px}}
 .r{background:var(--bleu)}.r:hover{background:#0e4a8c}
 .laisser{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:36px;padding:26px 28px;background:var(--ciel);border-radius:18px}.laisser h3{font-size:1.3rem}.laisser p{margin-top:8px;max-width:58ch}@media(max-width:700px){.laisser{flex-direction:column;align-items:flex-start;padding:22px 20px}}
+.jn{flex:none;width:44px;height:44px;padding:0;display:grid;place-items:center;background:none;border:1.5px solid #8390a0;border-radius:10px;color:var(--nuit);cursor:pointer}
+.jn:hover{background:var(--ciel)}.jn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.jn .so{display:none}html.nuit .jn .so{display:block}html.nuit .jn .lu{display:none}
+header .btn+.jn{margin-left:-16px}
+@media(max-width:1020px){header{gap:14px}header .btn+.jn{margin-left:0}header:not(:has(.menu)) .jn{margin-left:auto}}
+html.nuit{color-scheme:dark;--nuit:#e9eef5;--papier:#0f1827;--ciel:#1a2940;--argent:#1a2940;--trait:#2f3f58;--gris:#aebbcc;--lien:#86bdf7;--carte:#162235}
+html.nuit header,html.nuit nav,html.nuit .barre,html.nuit .rea,html.nuit .avis{background:var(--papier)}
+html.nuit .barre{box-shadow:0 -1px 0 var(--trait)}
+html.nuit .metiers li,html.nuit .cartes figure,html.nuit form{background:var(--carte)}
+html.nuit .champ{background:var(--papier)}
+html.nuit .txt p,html.nuit .deux>div>p{color:#c9d3e0}
+html.nuit .hero{background:#29435f}html.nuit .hero::before{background:#46688c}
+html.nuit .logo [fill="#0d1626"]{fill:#e9eef5}html.nuit .logo [fill="#8c1a2f"]{fill:#c93c57}
+html.nuit .d:hover,html.nuit .barre .l:hover{color:#0d1626}
+html.nuit .coord .l:hover,html.nuit .vb button:hover{color:#0d1626}
+html.nuit .rge a,html.nuit .cartes .lien{color:var(--lien)}html.nuit .cartes .lien:hover{color:#fff}
+html.nuit nav a:hover,html.nuit nav a[aria-current]{border-color:var(--lien)}
+html.nuit .tags a:hover{color:#fff}html.nuit .err{color:#ff9aa5}
+html.nuit footer{background:#0a111d}html.nuit dialog{background:#0a111d}
+html.nuit .coord{color:#fff}
+html.nuit .saut:focus{color:#0d1626}
+html.nuit :focus-visible{outline-color:var(--lien)}html.nuit .coord :focus-visible{outline-color:var(--jaune)}
+html.nuit .ch label:hover span{border-color:var(--lien)}
+@media(min-width:1021px) and (max-width:1160px){header .btn+.jn{margin-left:-8px}}
+@media(max-width:480px){header{gap:10px}.marque{gap:9px;font-size:1.2rem}.logo{height:32px}.menu{gap:6px;font-size:1rem}}
+@media(max-width:350px){header{padding:0 14px;gap:6px}.marque{font-size:1.05rem;gap:7px}.logo{height:27px}}
+.metiers a{color:var(--bleu);font-weight:500}html.nuit .metiers a{color:var(--lien)}
 </style>
+<script>try{if(localStorage.getItem('theme')==='nuit')document.documentElement.classList.add('nuit')}catch(e){}</script>
+
 </head>
 <body>
-<header><a class="marque" href="index.html"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#8c1a2f" d="M262,240L447,112L447,177L262,269z"/><path fill="#0d1626" d="M461,112L646,240L646,269L461,177z"/><path fill="#0d1626" d="M234,305L296,275L296,450L234,455z"/><path fill="#8c1a2f" d="M309,258L372,228L372,443L309,448z"/><path fill="#0d1626" d="M385,219L447,190L447,436L385,441z"/><path fill="#8c1a2f" d="M461,190L523,220L523,440L461,436z"/><path fill="#8c1a2f" d="M537,228L599,258L599,448L537,443z"/><path fill="#0d1626" d="M613,275L674,305L674,455L613,450z"/><path fill="#0d1626" d="M166,481L447,452L447,527L166,509z"/><path fill="#0d1626" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a><nav aria-label="Menu"><a href="index.html">Retour au site</a></nav><a class="btn r" href="tel:+33649329960">06 49 32 99 60</a></header>
+<header><a class="marque" href="index.html"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#8c1a2f" d="M262,240L447,112L447,177L262,269z"/><path fill="#0d1626" d="M461,112L646,240L646,269L461,177z"/><path fill="#0d1626" d="M234,305L296,275L296,450L234,455z"/><path fill="#8c1a2f" d="M309,258L372,228L372,443L309,448z"/><path fill="#0d1626" d="M385,219L447,190L447,436L385,441z"/><path fill="#8c1a2f" d="M461,190L523,220L523,440L461,436z"/><path fill="#8c1a2f" d="M537,228L599,258L599,448L537,443z"/><path fill="#0d1626" d="M613,275L674,305L674,455L613,450z"/><path fill="#0d1626" d="M166,481L447,452L447,527L166,509z"/><path fill="#0d1626" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a><nav aria-label="Menu"><a href="index.html">Retour au site</a></nav><a class="btn r" href="tel:+33649329960">06 49 32 99 60</a><button type="button" class="jn" aria-label="Mode nuit" aria-pressed="false"><svg class="lu" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="so" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg></button>
+</header>
 <main><section><div class="ml">
 <h1>Mentions légales</h1>
 <p style="margin-top:18px">Pour toute question relative au site internet, merci de contacter Alvin Nowakowski : <a href="mailto:contact@anowakowski.eu">contact@anowakowski.eu</a>.</p>
@@ -166,7 +196,7 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 <h2>Hébergeur</h2>
 <p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Téléphone : +1 877 448 4820. Site : <a href="https://github.com">github.com</a></p>
 <h2>Données personnelles</h2>
-<p>Ce site ne dépose pas de cookies et n’utilise aucun outil de mesure d’audience. Le formulaire n’enregistre rien : il prépare un e-mail ou un SMS que vous envoyez vous-même.</p>
+<p>Ce site ne dépose pas de cookies et n’utilise aucun outil de mesure d’audience. Le formulaire n’enregistre rien : il prépare un e-mail ou un SMS que vous envoyez vous-même. Votre choix du mode jour ou nuit est gardé dans votre navigateur, sans nous être transmis.</p>
 <p>Les informations que vous envoyez servent uniquement à répondre à votre demande et à suivre votre projet. Vous pouvez demander à les consulter, les corriger ou les supprimer en écrivant à <a href="mailto:bsr14100@gmail.com">bsr14100@gmail.com</a>, et adresser une réclamation à la <a href="https://www.cnil.fr">CNIL</a>.</p>
 <p>Les liens vers Facebook et Google ouvrent des sites extérieurs, qui appliquent leurs propres règles sur les données et les cookies.</p>
 <p>L’hébergeur peut enregistrer l’adresse IP des visiteurs pour assurer la sécurité du service.</p>
@@ -174,4 +204,9 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 <p>Les textes et les images de ce site ne peuvent pas être réutilisés sans l’accord de Steeve Benoit.</p>
 </div></section></main>
 <footer><div class="in"><span>Steeve Benoit, neuf et rénovation</span><a href="index.html">Retour au site</a></div></footer>
+<script>
+(()=>{const r=document.documentElement,b=document.querySelector('.jn'),t=document.querySelector('meta[name=theme-color]');
+const maj=()=>{const n=r.classList.contains('nuit');b.setAttribute('aria-pressed',n);b.title=n?'Passer en mode jour':'Passer en mode nuit';if(t)t.content=n?'#0f1827':'#ffffff'};
+b.addEventListener('click',()=>{const n=r.classList.toggle('nuit');try{localStorage.setItem('theme',n?'nuit':'jour')}catch(e){}maj()});maj()})();
+</script>
 </body></html>

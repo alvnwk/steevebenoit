@@ -95,7 +95,7 @@ dialog img{display:block;max-width:94vw;max-height:calc(94vh - 72px);max-height:
 .vb{display:flex;align-items:center;gap:8px;height:72px;padding:0 14px 0 18px}.vb p{flex:1;font-weight:500;line-height:1.25}.vb button{width:46px;height:46px;border-radius:10px;border:2px solid #8492a6;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}.vb button:hover{background:#fff;color:var(--nuit)}.vb svg,.menu svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round}
 .menu{display:none}
 .barre{display:none}
-@media(max-width:920px){
+@media(max-width:1020px){
 header .btn{display:none}
 .menu{display:flex;align-items:center;gap:8px;margin-left:auto;min-height:44px;padding:0 4px;background:none;border:0;color:#fff;font:600 1.0625rem Franklin,sans-serif;cursor:pointer}
 nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--nuit);padding:0 var(--g) 14px;box-shadow:0 14px 24px rgba(5,10,20,.35)}nav.ouvert{display:flex}nav a{padding:14px 0;border:0;border-top:1px solid #2b3a52;font-size:1.15rem}
@@ -142,7 +142,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--bleu)}
 .tags a:hover{background:var(--bleu);border-color:var(--bleu)}
 .suite{background:var(--ciel)}
 @media(max-width:1100px) and (min-width:601px){.metiers{grid-template-columns:1fr 1fr}}
-@media(max-width:920px){
+@media(max-width:1020px){
 nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-color:var(--trait)}
 .hero::before{inset:auto 0 0 0;height:36%;border-radius:0}
 .barre{background:#fff;box-shadow:0 -1px 0 var(--trait),0 -8px 20px rgba(13,22,38,.08)}
@@ -162,14 +162,43 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 .avis .cta{margin-top:28px}
 @media(max-width:1100px){.cartes{columns:2}}
 @media(max-width:700px){.cartes{columns:1}.cartes figure{padding:20px}}
-@media(min-width:921px) and (max-width:1080px){header{gap:18px}nav{gap:14px}header .btn{padding:6px 14px}}
+@media(min-width:1021px) and (max-width:1160px){header{gap:18px}nav{gap:14px}header .btn{padding:6px 14px}}
 .cartes .lien{display:inline-block;margin-top:8px;padding:6px 0;color:var(--bleu);font-weight:500}.cartes .lien:hover{color:var(--nuit)}
 .note-g{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:20px;font-size:1.175rem}.note-g svg{width:36px;height:36px}.note-g b{font:600 2.1rem/1.1 Franklin,sans-serif}
 .note+.note{margin-top:10px}
 .rge{margin-top:18px;padding:18px 24px;background:var(--ciel);border-radius:18px}.rge a{color:var(--bleu);font-weight:500}@media(max-width:600px){.rge{margin-top:12px;padding:18px 20px}}
 .r{background:var(--bleu)}.r:hover{background:#0e4a8c}
 .laisser{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:36px;padding:26px 28px;background:var(--ciel);border-radius:18px}.laisser h3{font-size:1.3rem}.laisser p{margin-top:8px;max-width:58ch}@media(max-width:700px){.laisser{flex-direction:column;align-items:flex-start;padding:22px 20px}}
+.jn{flex:none;width:44px;height:44px;padding:0;display:grid;place-items:center;background:none;border:1.5px solid #8390a0;border-radius:10px;color:var(--nuit);cursor:pointer}
+.jn:hover{background:var(--ciel)}.jn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.jn .so{display:none}html.nuit .jn .so{display:block}html.nuit .jn .lu{display:none}
+header .btn+.jn{margin-left:-16px}
+@media(max-width:1020px){header{gap:14px}header .btn+.jn{margin-left:0}header:not(:has(.menu)) .jn{margin-left:auto}}
+html.nuit{color-scheme:dark;--nuit:#e9eef5;--papier:#0f1827;--ciel:#1a2940;--argent:#1a2940;--trait:#2f3f58;--gris:#aebbcc;--lien:#86bdf7;--carte:#162235}
+html.nuit header,html.nuit nav,html.nuit .barre,html.nuit .rea,html.nuit .avis{background:var(--papier)}
+html.nuit .barre{box-shadow:0 -1px 0 var(--trait)}
+html.nuit .metiers li,html.nuit .cartes figure,html.nuit form{background:var(--carte)}
+html.nuit .champ{background:var(--papier)}
+html.nuit .txt p,html.nuit .deux>div>p{color:#c9d3e0}
+html.nuit .hero{background:#29435f}html.nuit .hero::before{background:#46688c}
+html.nuit .logo [fill="#0d1626"]{fill:#e9eef5}html.nuit .logo [fill="#8c1a2f"]{fill:#c93c57}
+html.nuit .d:hover,html.nuit .barre .l:hover{color:#0d1626}
+html.nuit .coord .l:hover,html.nuit .vb button:hover{color:#0d1626}
+html.nuit .rge a,html.nuit .cartes .lien{color:var(--lien)}html.nuit .cartes .lien:hover{color:#fff}
+html.nuit nav a:hover,html.nuit nav a[aria-current]{border-color:var(--lien)}
+html.nuit .tags a:hover{color:#fff}html.nuit .err{color:#ff9aa5}
+html.nuit footer{background:#0a111d}html.nuit dialog{background:#0a111d}
+html.nuit .coord{color:#fff}
+html.nuit .saut:focus{color:#0d1626}
+html.nuit :focus-visible{outline-color:var(--lien)}html.nuit .coord :focus-visible{outline-color:var(--jaune)}
+html.nuit .ch label:hover span{border-color:var(--lien)}
+@media(min-width:1021px) and (max-width:1160px){header .btn+.jn{margin-left:-8px}}
+@media(max-width:480px){header{gap:10px}.marque{gap:9px;font-size:1.2rem}.logo{height:32px}.menu{gap:6px;font-size:1rem}}
+@media(max-width:350px){header{padding:0 14px;gap:6px}.marque{font-size:1.05rem;gap:7px}.logo{height:27px}}
+.metiers a{color:var(--bleu);font-weight:500}html.nuit .metiers a{color:var(--lien)}
 </style>
+<script>try{if(localStorage.getItem('theme')==='nuit')document.documentElement.classList.add('nuit')}catch(e){}</script>
+
 </head>
 <body>
 <a class="saut" href="#main">Aller au contenu</a>
@@ -178,6 +207,7 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 <button type="button" class="menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
 <nav id="nav" aria-label="Menu"><a href="#travaux">Travaux</a><a href="realisations.html">Réalisations</a><a href="#avis">Avis</a><a href="#demande">Votre projet</a><a href="#contact">Contact</a></nav>
 <a class="btn r" href="tel:+33649329960">06 49 32 99 60</a>
+<button type="button" class="jn" aria-label="Mode nuit" aria-pressed="false"><svg class="lu" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="so" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg></button>
 </header>
 <main id="main">
 <div class="hero">
@@ -192,7 +222,7 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 <h2>Les travaux proposés</h2>
 <ul class="metiers">
 <li><svg viewBox="0 0 72 72" aria-hidden="true"><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="15" width="36" height="14" rx="3" fill="#fff" stroke="none"/><path d="M51 22h6v13H36v8" stroke-width="4"/><path d="M36 45v12" stroke-width="8"/></g></svg><div><h3>Peinture</h3><p>Intérieur et extérieur : murs, plafonds, façades.</p></div></li>
-<li><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M24 23h32v13L43 54H12l12-18z" fill="#fff"/><rect x="20" y="18" width="38" height="14" rx="7" fill="#fff" stroke="#8f1258" stroke-width="2.5"/><circle cx="51" cy="25" r="3" fill="#8f1258"/></svg><div><h3>Sols et murs</h3><p>Pose de revêtements, pour refaire une pièce ou finir une construction.</p></div></li>
+<li><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M24 23h32v13L43 54H12l12-18z" fill="#fff"/><rect x="20" y="18" width="38" height="14" rx="7" fill="#fff" stroke="#8f1258" stroke-width="2.5"/><circle cx="51" cy="25" r="3" fill="#8f1258"/></svg><div><h3>Sols et murs</h3><p>Revêtements intérieurs, et <a href="realisations.html#terrasse">moquette de pierre</a> pour les terrasses et allées.</p></div></li>
 <li><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M14 30h30a12 12 0 0 1 12 12v4H46v-3a3 3 0 0 0-3-3H14z" fill="#fff"/><path d="M29 30V19M20 18h18" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M51 50c3 4 4 5.500 4 7.500a4 4 0 0 1-8 0c0-2 1-3.500 4-7.500z" fill="#fff"/></svg><div><h3>Plomberie et sanitaires</h3><p>Salle de bains, cuisine, WC : installation et remplacement.</p></div></li>
 <li><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M11 36 36 14l25 22" fill="none" stroke="#0d1626" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 38v19h34V38" fill="none" stroke="#0d1626" stroke-width="5" stroke-linejoin="round"/><path d="M27 47q4.500-7 9 0t9 0" fill="none" stroke="#0d1626" stroke-width="4" stroke-linecap="round"/></svg><div><h3>Isolation</h3><p>À l’intérieur, ou par l’extérieur pour envelopper toute la maison.</p></div></li>
 </ul>
@@ -275,5 +305,10 @@ ps.forEach((b,i)=>b.addEventListener('click',()=>{voir(i);v.showModal()}));
 $('vp').onclick=()=>voir(k-1);$('vn').onclick=()=>voir(k+1);$('vx').onclick=()=>v.close();
 v.addEventListener('click',e=>{if(e.target===v)v.close()});
 v.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')voir(k-1);if(e.key==='ArrowRight')voir(k+1)});
+</script>
+<script>
+(()=>{const r=document.documentElement,b=document.querySelector('.jn'),t=document.querySelector('meta[name=theme-color]');
+const maj=()=>{const n=r.classList.contains('nuit');b.setAttribute('aria-pressed',n);b.title=n?'Passer en mode jour':'Passer en mode nuit';if(t)t.content=n?'#0f1827':'#ffffff'};
+b.addEventListener('click',()=>{const n=r.classList.toggle('nuit');try{localStorage.setItem('theme',n?'nuit':'jour')}catch(e){}maj()});maj()})();
 </script>
 </body></html>
