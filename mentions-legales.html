@@ -100,13 +100,12 @@ nav a:hover,nav a[aria-current]{border-color:var(--rouge)}
 .van{animation:arrive .9s cubic-bezier(.2,.8,.2,1) both}
 @keyframes arrive{from{transform:translateX(14%)}}
 .metiers{grid-template-columns:repeat(4,1fr);gap:18px}
-.metiers li{display:flex;flex-direction:column;gap:30px;padding:26px 24px 28px;border:0;border-radius:18px;color:#fff}
-.metiers li:nth-child(1){background:var(--rouge)}
-.metiers li:nth-child(2){background:var(--prune)}
-.metiers li:nth-child(3){background:var(--bleu)}
-.metiers li:nth-child(4){background:var(--jaune);color:var(--nuit)}
-.metiers svg{width:76px;height:76px;margin:-6px 0 0 -8px;border-radius:0}
-.metiers p{color:inherit}
+.metiers li{display:flex;flex-direction:column;gap:20px;padding:24px;border:1px solid var(--trait);border-radius:18px;background:#fff}
+.metiers li:nth-child(1) svg{background:var(--rouge)}
+.metiers li:nth-child(2) svg{background:var(--prune)}
+.metiers li:nth-child(3) svg{background:var(--bleu)}
+.metiers li:nth-child(4) svg{background:var(--jaune)}
+.metiers svg{width:68px;height:68px;border-radius:16px}
 .note{border:0;padding-top:0}
 #realisations{padding-top:0}
 .ch label:hover span{border-color:var(--bleu)}
@@ -127,7 +126,7 @@ nav{background:#fff;box-shadow:0 16px 24px rgba(13,22,38,.14)}nav a{border-top-c
 }
 @media(max-width:600px){
 .metiers{grid-template-columns:1fr;gap:12px}
-.metiers li{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:center;padding:18px 20px 18px 14px}.metiers svg{width:60px;height:60px;margin:0}
+.metiers li{display:grid;grid-template-columns:60px 1fr;gap:16px;align-items:center;padding:18px}.metiers svg{width:60px;height:60px;border-radius:14px}
 }
 @media(prefers-reduced-motion:reduce){.van{animation:none}.ph img{transition:none}}
 .avis{background:#fff;padding-top:0}.avis .src{margin-top:14px;color:var(--gris)}
