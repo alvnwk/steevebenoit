@@ -196,6 +196,16 @@ html.nuit .ch label:hover span{border-color:var(--lien)}
 @media(max-width:480px){header{gap:10px}.marque{gap:9px;font-size:1.2rem}.logo{height:32px}.menu{gap:6px;font-size:1rem}}
 @media(max-width:350px){header{padding:0 14px;gap:6px}.marque{font-size:1.05rem;gap:7px}.logo{height:27px}}
 .metiers a{color:var(--bleu);font-weight:500}html.nuit .metiers a{color:var(--lien)}
+@view-transition{navigation:auto}
+.menu path{transform-box:view-box;transform-origin:12px 12px;transition:transform .3s ease,opacity .2s ease}
+.menu[aria-expanded=true] path:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] path:nth-child(2){opacity:0}
+.menu[aria-expanded=true] path:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:1020px){
+.menu~nav{display:flex;z-index:-1;visibility:hidden;opacity:0;transform:translateY(-14px);transition:opacity .3s ease,transform .3s ease,visibility 0s .3s}
+.menu~nav.ouvert{visibility:visible;opacity:1;transform:none;transition:opacity .3s ease,transform .3s ease,visibility 0s}
+}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.menu path,.menu~nav,.menu~nav.ouvert{transition:none}}
 </style>
 <script>try{if(localStorage.getItem('theme')==='nuit')document.documentElement.classList.add('nuit')}catch(e){}</script>
 
@@ -204,7 +214,7 @@ html.nuit .ch label:hover span{border-color:var(--lien)}
 <a class="saut" href="#main">Aller au contenu</a>
 <header>
 <a class="marque" href="#main"><svg class="logo" viewBox="166 112 576 415" aria-hidden="true"><path fill="#8c1a2f" d="M262,240L447,112L447,177L262,269z"/><path fill="#0d1626" d="M461,112L646,240L646,269L461,177z"/><path fill="#0d1626" d="M234,305L296,275L296,450L234,455z"/><path fill="#8c1a2f" d="M309,258L372,228L372,443L309,448z"/><path fill="#0d1626" d="M385,219L447,190L447,436L385,441z"/><path fill="#8c1a2f" d="M461,190L523,220L523,440L461,436z"/><path fill="#8c1a2f" d="M537,228L599,258L599,448L537,443z"/><path fill="#0d1626" d="M613,275L674,305L674,455L613,450z"/><path fill="#0d1626" d="M166,481L447,452L447,527L166,509z"/><path fill="#0d1626" d="M461,452L742,481L742,509L461,527z"/></svg><span>Steeve <b>Benoit</b></span></a>
-<button type="button" class="menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
+<button type="button" class="menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>Menu</button>
 <nav id="nav" aria-label="Menu"><a href="#travaux">Travaux</a><a href="realisations.html">Réalisations</a><a href="#avis">Avis</a><a href="#demande">Votre projet</a><a href="#contact">Contact</a></nav>
 <a class="btn r" href="tel:+33649329960">06 49 32 99 60</a>
 <button type="button" class="jn" aria-label="Mode nuit" aria-pressed="false"><svg class="lu" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="so" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg></button>
@@ -298,6 +308,7 @@ $('f').addEventListener('submit',ev=>{
 const mb=document.querySelector('.menu'),nv=$('nav'),mm=o=>{nv.classList.toggle('ouvert',o);mb.setAttribute('aria-expanded',o)};
 mb.addEventListener('click',()=>mm(!nv.classList.contains('ouvert')));
 nv.addEventListener('click',()=>mm(false));
+document.addEventListener('click',e=>{if(nv.classList.contains('ouvert')&&!e.target.closest('nav,.menu'))mm(false)});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('ouvert')){mm(false);mb.focus()}});
 const ps=[...document.querySelectorAll('.ph')],v=$('v');let k=0;
 const voir=i=>{k=(i+ps.length)%ps.length;const g=ps[k].firstElementChild;$('vi').src=g.src;$('vi').alt=g.alt;$('vc').textContent=ps[k].dataset.c};

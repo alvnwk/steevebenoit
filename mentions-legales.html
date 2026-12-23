@@ -171,6 +171,16 @@ html.nuit .ch label:hover span{border-color:var(--lien)}
 @media(max-width:480px){header{gap:10px}.marque{gap:9px;font-size:1.2rem}.logo{height:32px}.menu{gap:6px;font-size:1rem}}
 @media(max-width:350px){header{padding:0 14px;gap:6px}.marque{font-size:1.05rem;gap:7px}.logo{height:27px}}
 .metiers a{color:var(--bleu);font-weight:500}html.nuit .metiers a{color:var(--lien)}
+@view-transition{navigation:auto}
+.menu path{transform-box:view-box;transform-origin:12px 12px;transition:transform .3s ease,opacity .2s ease}
+.menu[aria-expanded=true] path:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] path:nth-child(2){opacity:0}
+.menu[aria-expanded=true] path:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:1020px){
+.menu~nav{display:flex;z-index:-1;visibility:hidden;opacity:0;transform:translateY(-14px);transition:opacity .3s ease,transform .3s ease,visibility 0s .3s}
+.menu~nav.ouvert{visibility:visible;opacity:1;transform:none;transition:opacity .3s ease,transform .3s ease,visibility 0s}
+}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.menu path,.menu~nav,.menu~nav.ouvert{transition:none}}
 </style>
 <script>try{if(localStorage.getItem('theme')==='nuit')document.documentElement.classList.add('nuit')}catch(e){}</script>
 
