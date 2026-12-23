@@ -206,6 +206,7 @@ html.nuit .ch label:hover span{border-color:var(--lien)}
 .menu~nav.ouvert{visibility:visible;opacity:1;transform:none;transition:opacity .3s ease,transform .3s ease,visibility 0s}
 }
 @media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.menu path,.menu~nav,.menu~nav.ouvert{transition:none}}
+html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){animation-duration:.6s;animation-timing-function:ease-in-out}
 </style>
 <script>try{if(localStorage.getItem('theme')==='nuit')document.documentElement.classList.add('nuit')}catch(e){}</script>
 
@@ -320,6 +321,8 @@ v.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')voir(k-1);if(e.key==='Ar
 <script>
 (()=>{const r=document.documentElement,b=document.querySelector('.jn'),t=document.querySelector('meta[name=theme-color]');
 const maj=()=>{const n=r.classList.contains('nuit');b.setAttribute('aria-pressed',n);b.title=n?'Passer en mode jour':'Passer en mode nuit';if(t)t.content=n?'#0f1827':'#ffffff'};
-b.addEventListener('click',()=>{const n=r.classList.toggle('nuit');try{localStorage.setItem('theme',n?'nuit':'jour')}catch(e){}maj()});maj()})();
+const ch=()=>{const n=r.classList.toggle('nuit');try{localStorage.setItem('theme',n?'nuit':'jour')}catch(e){}maj()};
+b.addEventListener('click',()=>{if(!document.startViewTransition||matchMedia('(prefers-reduced-motion:reduce)').matches)return ch();
+r.classList.add('fondu');const v=document.startViewTransition(ch);v.ready.catch(()=>{});b.v=v;v.finished.finally(()=>{if(b.v===v)r.classList.remove('fondu')})});maj()})();
 </script>
 </body></html>
