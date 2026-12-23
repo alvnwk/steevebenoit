@@ -209,6 +209,11 @@ html.nuit .ch label:hover span{border-color:var(--lien)}
 }
 @media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.menu path,.menu~nav,.menu~nav.ouvert{transition:none}}
 html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){animation-duration:.6s;animation-timing-function:ease-in-out}
+.avis .cartes{columns:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.avis .cartes figure{margin:0;display:flex;flex-direction:column;align-items:flex-start}
+.avis .cartes blockquote{margin-bottom:auto}
+@media(max-width:1020px){.avis .cartes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.avis .cartes{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script>try{if(localStorage.getItem('theme')==='nuit')document.documentElement.classList.add('nuit')}catch(e){}</script>
 
