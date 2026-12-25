@@ -102,12 +102,13 @@ html{scroll-padding-top:72px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .ml{background:#fff}.ml h1{font-size:clamp(2rem,4vw,3rem)}.ml .intro{max-width:62ch}
-.mg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;margin-top:40px}
-.mc{border:1px solid var(--trait);border-radius:18px;padding:28px}.mc h2{font-size:1.35rem;margin-bottom:18px}.mc p{max-width:70ch}.mc p+p{margin-top:12px}
-.pile{display:grid;gap:18px;grid-template-rows:auto auto 1fr}.tout{grid-column:1/-1}
-.mc dl{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:10px 20px}.mc dt{color:var(--gris)}.mc dd{margin:0;font-size:inherit;font-weight:500;overflow-wrap:anywhere}
-.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin:24px 0;padding:24px 0;border:solid var(--trait);border-width:1px 0}.pts h3{font-size:1.0625rem;margin-bottom:6px}
-@media(max-width:1020px){.mg,.pts{grid-template-columns:minmax(0,1fr)}.mg{margin-top:28px}.mc{padding:22px 20px}}
+.mp{margin-top:56px;font-size:clamp(1.5rem,2.6vw,2rem)}.mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.mc{border:1px solid var(--trait);border-radius:18px;padding:28px}.mc h3{font-size:1.25rem;margin-bottom:16px}.mc p{max-width:70ch}.mc p+p{margin-top:12px}
+.tout{grid-column:1/-1}
+.mc dl{display:grid;grid-template-columns:minmax(0,92px) minmax(0,1fr);gap:10px 16px}.mc dt{color:var(--gris)}.mc dd{margin:0;font-size:inherit;font-weight:500;overflow-wrap:anywhere}
+.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin:24px 0;padding:24px 0;border:solid var(--trait);border-width:1px 0}.pts h4{font-size:1.0625rem;margin-bottom:6px}
+@media(max-width:1020px){.pts{grid-template-columns:minmax(0,1fr)}.mp{margin-top:44px}.mc{padding:22px 20px}}
+@media(max-width:1150px){.mg{grid-template-columns:repeat(2,minmax(0,1fr))}.mg>.mc:nth-of-type(3){grid-column:1/-1}}@media(max-width:760px){.mg{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.mc dl{grid-template-columns:minmax(0,1fr);gap:0}.mc dd{margin-bottom:12px}}
 
 /* Version claire et colorée */
@@ -245,38 +246,47 @@ html.nuit .rg2{background:var(--carte)}html.nuit .rgs{color:var(--lien)}
 <main id="main"><section class="ml"><div class="in">
 <h1>Mentions légales</h1>
 <p class="intro">Pour toute demande relative au site internet, merci de contacter Alvin Nowakowski : <a href="mailto:contact@anowakowski.eu">contact@anowakowski.eu</a>.</p>
+<h2 class="mp">L’entreprise</h2>
 <div class="mg">
-<div class="mc"><h2>Éditeur du site</h2>
+<div class="mc"><h3>Coordonnées</h3>
 <dl>
 <dt>Nom</dt><dd>Steeve Benoit, entrepreneur individuel (EI)</dd>
 <dt>Adresse</dt><dd>6 allée des Cytises, 14100 Lisieux</dd>
 <dt>Téléphone</dt><dd><a href="tel:+33649329960">06 49 32 99 60</a></dd>
 <dt>E-mail</dt><dd><a href="mailto:bsr14100@gmail.com">bsr14100@gmail.com</a></dd>
+</dl></div>
+<div class="mc"><h3>Immatriculation</h3>
+<dl>
 <dt>SIREN</dt><dd>531 563 872, inscrit au Registre national des entreprises (RNE)</dd>
 <dt>SIRET</dt><dd>531 563 872 00021</dd>
 <dt>N° de TVA</dt><dd>FR85 531563872</dd>
-<dt>Publication</dt><dd>Alvin Nowakowski, directeur de la publication</dd>
-</dl>
+</dl></div>
+<div class="mc"><h3>Assurance professionnelle</h3>
+<p>Assurance décennale et responsabilité civile : MAAF Assurances SA, Chaban, 79180 Chauray. Zone couverte : France métropolitaine et Monaco.</p></div>
 <!-- À COMPLÉTER : médiateur de la consommation (nom, adresse, site) -->
 </div>
-<div class="pile"><div class="mc"><h2>Assurance professionnelle</h2>
-<p>Assurance décennale et responsabilité civile : MAAF Assurances SA, Chaban, 79180 Chauray. Zone couverte : France métropolitaine et Monaco.</p></div>
-<div class="mc"><h2>Hébergeur</h2>
+<h2 class="mp">Le site internet</h2>
+<div class="mg">
+<div class="mc"><h3>Publication</h3>
+<p>Éditeur : Steeve Benoit</p>
+<p>Directeur de la publication : Alvin Nowakowski</p></div>
+<div class="mc"><h3>Hébergeur</h3>
 <p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Téléphone : +1 877 448 4820. Site : <a href="https://github.com">github.com</a></p></div>
-<div class="mc"><h2>Contenu du site</h2>
-<p>Les textes et les images de ce site ne peuvent pas être réutilisés sans l’accord de Steeve Benoit.</p></div></div>
-<div class="mc tout"><h2>Données personnelles</h2>
+<div class="mc"><h3>Contenu du site</h3>
+<p>Les textes et les images de ce site ne peuvent pas être réutilisés sans l’accord de Steeve Benoit.</p></div>
+<div class="mc tout"><h3>Données personnelles</h3>
 <p>Ce site ne dépose pas de cookies et n’utilise aucun outil de mesure d’audience. Le formulaire n’enregistre rien : il prépare un e-mail ou un SMS que vous envoyez vous-même. Votre choix du mode jour ou nuit est gardé dans votre navigateur, sans nous être transmis.</p>
 <div class="pts">
-<div><h3>Responsable</h3><p>Steeve Benoit, dont les coordonnées figurent en haut de cette page. Il reçoit vos messages sur sa messagerie Gmail, fournie par Google, ou sur son téléphone.</p></div>
-<div><h3>Utilisation</h3><p>Votre nom, vos coordonnées, votre message et vos photos servent uniquement à répondre à votre demande, à préparer un devis et à suivre votre projet. Ils ne sont ni vendus, ni utilisés pour de la publicité.</p></div>
-<div><h3>Base légale</h3><p>Les démarches que vous demandez avant un contrat, puis l’exécution de ce contrat et les obligations légales de l’entreprise.</p></div>
-<div><h3>Durée</h3><p>Une demande sans suite est supprimée au plus tard un an après le dernier échange. Si des travaux sont réalisés, les devis, factures et documents du chantier sont gardés le temps prévu par la loi, en général dix ans.</p></div>
-<div><h3>Vos droits</h3><p>Vous pouvez demander à consulter, corriger, supprimer ou récupérer vos informations, ou vous opposer à leur utilisation ou la limiter, en écrivant à <a href="mailto:bsr14100@gmail.com">bsr14100@gmail.com</a>. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr">CNIL</a>.</p></div>
+<div><h4>Responsable</h4><p>Steeve Benoit, dont les coordonnées figurent en haut de cette page. Il reçoit vos messages sur sa messagerie Gmail, fournie par Google, ou sur son téléphone.</p></div>
+<div><h4>Utilisation</h4><p>Votre nom, vos coordonnées, votre message et vos photos servent uniquement à répondre à votre demande, à préparer un devis et à suivre votre projet. Ils ne sont ni vendus, ni utilisés pour de la publicité.</p></div>
+<div><h4>Base légale</h4><p>Les démarches que vous demandez avant un contrat, puis l’exécution de ce contrat et les obligations légales de l’entreprise.</p></div>
+<div><h4>Durée</h4><p>Une demande sans suite est supprimée au plus tard un an après le dernier échange. Si des travaux sont réalisés, les devis, factures et documents du chantier sont gardés le temps prévu par la loi, en général dix ans.</p></div>
+<div><h4>Vos droits</h4><p>Vous pouvez demander à consulter, corriger, supprimer ou récupérer vos informations, ou vous opposer à leur utilisation ou la limiter, en écrivant à <a href="mailto:bsr14100@gmail.com">bsr14100@gmail.com</a>. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr">CNIL</a>.</p></div>
 </div>
 <p>Les liens vers Facebook et Google ouvrent des sites extérieurs, qui appliquent leurs propres règles sur les données et les cookies.</p>
 <p>L’hébergeur peut enregistrer l’adresse IP des visiteurs pour assurer la sécurité du service.</p></div>
-</div></div></section></main>
+</div>
+</div></section></main>
 <footer><div class="in"><span>Steeve Benoit, neuf et rénovation</span><a href="index.html">Retour au site</a></div></footer>
 <div class="barre sombre"><a class="btn r" href="tel:+33649329960">Appeler</a><a class="btn l" href="index.html#demande">Mon projet</a></div>
 <script>
